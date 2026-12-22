@@ -530,7 +530,7 @@ Argon联邦海军完全无法和强大的USC正面对抗。于是Argon寻求了B
 #columns(2,[
 	第二次改造者战争在CE 2946年爆发。一支改造者舰队的无人机在Beryll的控制下来到了太阳系，并且对内太阳系的金星、火星和地球展开了全面攻击。当时USC主力舰队都在其他星区，召回舰队的动作不够迅速，导致地球毫无防备。
 
-	CE 2984年2月5日，地球的最后一道防线Torus Æternal被摧毁，大批改造者无人机飞临地球上空。但是在*Jei Nirin*博士、*Tebathimanckatt*将军和*Elena Kho*少校#footnote([原文中Elena Kho的军衔为“上尉”，但是Elena在驾驶Getsu Fune出发寻找Kyle Brennan时已经是少校军衔，没有任何资料表明Elena在太阳系军衔被降级。另外，从上尉直接擢升到上校有些违反常识，因此译者认为此处是“少校”更加合理。])（后晋升为上校）的合作努力下，改造者舰队最终被摧毁。Elena Kho宁可牺牲生命也要拯救她的家园。
+	CE 2948年2月5日，地球的最后一道防线Torus Æternal被摧毁，大批改造者无人机飞临地球上空。但是在*Jei Nirin*博士、*Tebathimanckatt*将军和*Elena Kho*少校#footnote([原文中Elena Kho的军衔为“上尉”，但是Elena在驾驶Getsu Fune出发寻找Kyle Brennan时已经是少校军衔，没有任何资料表明Elena在太阳系军衔被降级。另外，从上尉直接擢升到上校有些违反常识，因此译者认为此处是“少校”更加合理。])（后晋升为上校）的合作努力下，改造者舰队最终被摧毁。Elena Kho宁可牺牲生命也要拯救她的家园。
 	#colbreak()
 	#figure(image("res/Torus Destroyed.jpg"), caption: [Torus Æternal被摧毁（图像回收自数据仓库）])
 ])
